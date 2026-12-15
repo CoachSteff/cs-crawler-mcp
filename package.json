@@ -1,6 +1,6 @@
 {
   "name": "cs-crawler-mcp-wrapper",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "NPX wrapper to run the cs-crawler-mcp (Python) MCP server",
   "private": false,
   "bin": {
@@ -10,7 +10,7 @@
     "type": "git",
     "url": "git+https://github.com/CoachSteff/cs-crawler-mcp.git"
   },
-  "author": "Steff VanHaverbeke",
+  "author": "Steff Vanhaverbeke",
   "license": "MIT",
   "engines": {
     "node": ">=16"
