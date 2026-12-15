@@ -52,7 +52,7 @@ python -m playwright install chromium
 pip install cs-crawler-mcp
 
 # Or install from source
-pip install git+https://github.com/CoachSteff/ccs-crawler-mcp.git
+pip install git+https://github.com/CoachSteff/cs-crawler-mcp.git
 ```
 
 ## ⚙️ Configuration
@@ -330,12 +330,6 @@ RestartSec=10
 WantedBy=multi-user.target
 ```
 
-
-## Support
-
-- **Issues**: [GitHub Issues](https://github.com/CoachSteff/cs-crawler-mcp/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/CoachSteff/cs-crawler-mcp/discussions)
-- **Documentation**: [Wiki](https://github.com/CoachSteff/cs-crawler-mcp/wiki)
 
 ---
 
